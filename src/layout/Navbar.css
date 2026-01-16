@@ -1,0 +1,92 @@
+nav.navbar {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid #2563eb;
+}
+
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  align-items: center;
+}
+
+.nav-item {
+  margin: 0;
+  position: relative;
+}
+
+.nav-item a,
+.logout-btn {
+  display: block;
+  padding: 1.25rem 2rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.nav-item a::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transition: width 0.3s ease;
+}
+
+.nav-item a:hover {
+  background: rgba(37, 99, 235, 0.1);
+  color: #60a5fa;
+}
+
+.nav-item a:hover::before {
+  width: 100%;
+}
+
+.nav-item a.active {
+  background: rgba(37, 99, 235, 0.2);
+  color: #60a5fa;
+  border-bottom: 3px solid #3b82f6;
+}
+
+.logout-btn {
+  margin-left: auto;
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-item a,
+  .logout-btn {
+    padding: 1rem;
+    width: 100%;
+    text-align: center;
+  }
+}

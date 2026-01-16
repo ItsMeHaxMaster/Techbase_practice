@@ -1,0 +1,14 @@
+footer.footer {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 2rem;
+  text-align: center;
+  margin-top: auto;
+  border-top: 2px solid #2563eb;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+}
+
+footer.footer p {
+  color: #94a3b8;
+  margin: 0;
+  font-size: 0.95rem;
+}
